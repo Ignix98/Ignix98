@@ -6,9 +6,9 @@
 📍 Valencia, Spain · 💼 Engineering/Programming · 🔗 https://ipserra.vercel.app
 
 ## 🎓 Education
-- **MSc in Automation and Industrial Computer Science** — UPV *(currently)*
-- **BSc in Industrial Electronics Engineering** — University of Valencia *(2019–2024)*
-- **Higher Technician Diploma in Multiplatform Application Development** *(2017–2019)*
+- **MSc in Automation and Industrial Computer Science** — UPV *(2024 - 2026)*
+- **BSc in Industrial Electronics Engineering** — University of Valencia *(2019 – 2024)*
+- **Higher Technician Diploma in Multiplatform Application Development** *(2017 – 2019)*
 
 **Bachelor’s Thesis:** *Characterization and validation of the dynamic model of a mobile robot*  
 **Grade:** 9.5/10
