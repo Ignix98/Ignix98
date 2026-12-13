@@ -5,9 +5,9 @@
 📍 Valencia, España · 💼 Ingeniería/Programación · 🔗 https://ipserra.vercel.app
 
 ## 🎓 Formación
-- **Máster en Automática e Informática Industrial** — UPV
-- **Grado en Ingeniería Electrónica Industrial** — Universitat de València *(2019–2024)*
-- **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma** *(2017–2019)*
+- **Máster en Automática e Informática Industrial** — UPV *(2024 - 2026)*
+- **Grado en Ingeniería Electrónica Industrial** — Universitat de València *(2019 – 2024)*
+- **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma** *(2017 – 2019)*
 
 **TFG:** *Caracterización y validación del modelo dinámico de un robot móvil*  
 **Nota:** 9,5/10
